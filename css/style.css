@@ -1,0 +1,14 @@
+body {
+  font-family: 'Plus Jakarta Sans', 'Cairo', sans-serif;
+}
+
+[dir="rtl"] body {
+  font-family: 'Cairo', 'Plus Jakarta Sans', sans-serif;
+}
+
+.hero-pattern {
+  background-color: #091426;
+  background-image:
+    radial-gradient(at 80% 20%, rgba(217, 119, 6, 0.22) 0px, transparent 50%),
+    radial-gradient(at 15% 80%, rgba(30, 58, 138, 0.35) 0px, transparent 55%);
+}
